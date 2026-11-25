@@ -1,7 +1,7 @@
 from django.db import models
 from django.template.backends import django
-import from django.contrib.auth.models import AbstractUser
-django.core.validators import MinLengthValidator, MaxLengthValidator
+from django.contrib.auth.models import AbstractUser
+from django.core.validators import MinLengthValidator, MaxLengthValidator
 from django.utils import timezone 
 from djaango.core.exceptions import ValidationError
 # Create your models here.
@@ -27,7 +27,7 @@ def validate_birth_date(v):
     if v > timezone.now().date():
         raise ValidationError("La date de naissance ne peut pas être dans le futur.")    
 class Patient (user):
-    national_id = models.CharField (max_length=8, unique=True, validators=[validate_birth_date)
+    national_id = models.CharField (max_length=8, unique=True, validators=[validate_birth_date])
 
     phone = models.CharField(max_length=8)
     birth_date = models.DateField()
