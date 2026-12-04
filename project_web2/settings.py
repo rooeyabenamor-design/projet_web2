@@ -77,7 +77,7 @@ WSGI_APPLICATION = 'project_web2.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'Ichrak_Cheour.sqlite3',
+        'NAME': BASE_DIR / 'roeya.benamor.sqlite3',
     }
 }
 
