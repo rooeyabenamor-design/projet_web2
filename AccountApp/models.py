@@ -34,6 +34,10 @@ class Doctor(User):
     updated_at = models.DateTimeField(auto_now=True)
     specialties = models.ManyToManyField(Specialty, related_name='doctors')
 
+    class Meta:
+        verbose_name = "doctor"
+        verbose_name_plural = "doctors"
+
 
 def validate_past_date(value):
     if value >= timezone.localdate():
@@ -53,3 +57,7 @@ class Patient(User):
     birth_date = models.DateField(validators=[validate_past_date])
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        verbose_name = "patient"
+        verbose_name_plural = "patients"

@@ -17,6 +17,10 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 
+from AccountApp import views
+
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('home/<str:name>/', views.home, name='homePage'),
+    path('specialties/', views.listSpecialities, name='listSpecialities'),
 ]

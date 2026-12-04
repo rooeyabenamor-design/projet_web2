@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Specialties</title>
+</head>
+<body>
+<h1>List of specialties</h1>
+<ul>
+    {% for spec in specialities %}
+    <li>
+        {{ spec.name }}
+        <ul>
+            {% for doctor in spec.doctors.all %}
+            <li>{{ doctor.get_full_name|default:doctor.username }}</li>
+            {% empty %}
+            <li>No doctors assigned.</li>
+            {% endfor %}
+        </ul>
+    </li>
+    {% empty %}
+    <li>No specialties available.</li>
+    {% endfor %}
+</ul>
+</body>
+</html>
