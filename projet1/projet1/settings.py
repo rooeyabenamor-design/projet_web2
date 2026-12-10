@@ -77,7 +77,7 @@ WSGI_APPLICATION = 'projet1.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'Ahmed_Hedfi.sqlite3',
+        'NAME': BASE_DIR / 'roeya_benamor.sqlite3',
     }
 }
 
